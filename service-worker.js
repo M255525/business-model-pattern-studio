@@ -1,8 +1,9 @@
 // 僅供「加入主畫面」安裝需求使用：network-first + 同源快取備援，不快取跨網域請求。
-const CACHE_NAME = 'business-model-pattern-studio-shell-v2';
+const CACHE_NAME = 'business-model-pattern-studio-shell-v3';
 const SHELL_FILES = [
   './',
   './index.html',
+  './feedback.js',
   './patterns.js',
   './manual.html',
   './watermark.png',
