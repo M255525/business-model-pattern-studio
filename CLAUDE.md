@@ -30,3 +30,6 @@ localStorage 全部用 `bmPatternStudio.` 前綴（settings／history／draft／
 
 ## 部署
 2026-10-26 已上線：公開 repo `M255525/business-model-pattern-studio`，GitHub Pages https://m255525.github.io/business-model-pattern-studio/ （Actions workflow `deploy-pages.yml`，分支 master，push 即自動部署）。已加入程式牆與 github-dashboard 的 `REPO_META`。
+
+## AI 備援
+**AI 備援共用檔 `ai-backup.js`**（2026-12-30 加，正本在 `小工具/tool-scaffold/template/`，改正本後跑 `node ai-backup-sync.mjs --write`，不要直接改這份）：攔截送往 6 家 AI 官方網址的請求——停用的舊模型名稱自動換新、額度用完／忙碌／下架時換同一家其他模型（Gemini 都有免費額度的全試，其他家只往更便宜的換）、失敗時丟出中文原因與處理方法；要在其他程式之前載入。
